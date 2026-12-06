@@ -1,5 +1,5 @@
 --[[
-	N O V A   U I   -   Roblox UI Library   v1.0 (Executor Edition)
+	N O V A   U I   -   Roblox UI Library   v1.0 (Executor Edition
 
 	Schnellstart:
 		local Library = loadstring(game:HttpGet("DEIN_RAW_LINK"))()
